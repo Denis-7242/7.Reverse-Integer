@@ -43,40 +43,36 @@ public class Main {
         }
     }
 }
-
 ▶️ How to Run
 
-1.Save the code in a file called Main.java.
+Save the code in a file called Main.java.
 
-2.Compile the program:
+Compile the program:
 
 javac Main.java
 
-3.Run the program:
+
+Run the program:
 
 java Main
 
 ✅ Example Output
-
 input: 123 -> output: 321
 input: -456 -> output: -654
 input: 1534236469 -> output: 0
 
 🧠 Key Notes
 
--Uses long during reversal to detect overflow.
+Uses long during reversal to detect overflow.
 
--Returns 0 if the reversed integer goes outside the 32-bit signed range.
+Returns 0 if the reversed integer goes outside the 32-bit signed range.
 
--Works for both positive and negative integers.
+Works for both positive and negative integers.
 
 📖 Reference
 
--LeetCode Problem #7 – Reverse Integer
+LeetCode Problem #7 – Reverse Integer
 
 👨‍💻 Author
 
 Made with ❤️ by Denis-7242
-
-🌐 Connect With Me
-<p align="center"> <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /> <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /> <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /> <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </p> ```
